@@ -16,4 +16,4 @@ MonoBehaviour:
   overrideShaderVariantLimit: 0
   customInterpolatorErrorThreshold: 32
   customInterpolatorWarningThreshold: 16
-  c
+  customHeatmapValues: {fileID: 0}
